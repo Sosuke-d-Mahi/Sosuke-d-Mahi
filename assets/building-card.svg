@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="204" viewBox="0 0 880 204" fill="none">
+  <style>
+    .h1 { font: 600 32px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; fill: #F3F4F6; letter-spacing: -0.5px; }
+    .h2 { font: 600 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; fill: #F3F4F6; letter-spacing: -0.2px; }
+    .h3 { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; fill: #F3F4F6; }
+    .sub { font: 400 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; fill: #9CA3AF; }
+    .body { font: 400 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; fill: #9CA3AF; }
+    .muted { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; fill: #6B7280; }
+    .mono { font: 500 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #9CA3AF; }
+    .stat { font: 600 24px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; fill: #F3F4F6; }
+  </style>
+  <rect width="880" height="204" rx="12" fill="#13161C"/>
+  <rect x="0.5" y="0.5" width="879" height="203" rx="11.5" stroke="#272B36"/>
+  
+  <text x="28" y="38" class="h2">Currently Building &amp; Exploring</text>
+  <g transform="translate(28, 60)">
+      <rect width="196" height="118" rx="8" fill="#181C24" stroke="#272B36"/>
+      <text x="14" y="26" class="h3">Lagbeto Platform</text>
+      <text x="14" y="48" class="body">Building full-stack</text>
+      <text x="14" y="65" class="body">commerce and service...</text>
+      <g transform="translate(14, 82)">
+        <rect width="69" height="22" rx="6" fill="#181C24" stroke="#272B36"/>
+        <text x="34.5" y="15" text-anchor="middle" style="font: 500 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #9CA3AF;">Next.js</text>
+      </g>
+  <g transform="translate(91, 82)">
+        <rect width="90" height="22" rx="6" fill="#181C24" stroke="#272B36"/>
+        <text x="45" y="15" text-anchor="middle" style="font: 500 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #9CA3AF;">PostgreSQL</text>
+      </g>
+    </g>
+  <g transform="translate(238, 60)">
+      <rect width="196" height="118" rx="8" fill="#181C24" stroke="#272B36"/>
+      <text x="14" y="26" class="h3">api-docs</text>
+      <text x="14" y="48" class="body">Interactive API</text>
+      <text x="14" y="65" class="body">documentation and testi...</text>
+      <g transform="translate(14, 82)">
+        <rect width="90" height="22" rx="6" fill="#181C24" stroke="#272B36"/>
+        <text x="45" y="15" text-anchor="middle" style="font: 500 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #9CA3AF;">TypeScript</text>
+      </g>
+  <g transform="translate(112, 82)">
+        <rect width="69" height="22" rx="6" fill="#181C24" stroke="#272B36"/>
+        <text x="34.5" y="15" text-anchor="middle" style="font: 500 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #9CA3AF;">Node.js</text>
+      </g>
+    </g>
+  <g transform="translate(448, 60)">
+      <rect width="196" height="118" rx="8" fill="#181C24" stroke="#272B36"/>
+      <text x="14" y="26" class="h3">Distributed Systems</text>
+      <text x="14" y="48" class="body">Designing resilient</text>
+      <text x="14" y="65" class="body">backends and Go...</text>
+      <g transform="translate(14, 82)">
+        <rect width="44" height="22" rx="6" fill="#181C24" stroke="#272B36"/>
+        <text x="22" y="15" text-anchor="middle" style="font: 500 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #9CA3AF;">Go</text>
+      </g>
+  <g transform="translate(66, 82)">
+        <rect width="62" height="22" rx="6" fill="#181C24" stroke="#272B36"/>
+        <text x="31" y="15" text-anchor="middle" style="font: 500 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #9CA3AF;">Docker</text>
+      </g>
+    </g>
+  <g transform="translate(658, 60)">
+      <rect width="196" height="118" rx="8" fill="#181C24" stroke="#272B36"/>
+      <text x="14" y="26" class="h3">AI Workflows</text>
+      <text x="14" y="48" class="body">Integrating LLM agents and</text>
+      <text x="14" y="65" class="body">developer tooling.</text>
+      <g transform="translate(14, 82)">
+        <rect width="62" height="22" rx="6" fill="#181C24" stroke="#272B36"/>
+        <text x="31" y="15" text-anchor="middle" style="font: 500 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #9CA3AF;">Python</text>
+      </g>
+  <g transform="translate(84, 82)">
+        <rect width="62" height="22" rx="6" fill="#181C24" stroke="#272B36"/>
+        <text x="31" y="15" text-anchor="middle" style="font: 500 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #9CA3AF;">Gemini</text>
+      </g>
+    </g>
+</svg>

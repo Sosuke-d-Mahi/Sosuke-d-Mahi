@@ -1,0 +1,83 @@
+{
+  "username": "Sosuke-d-Mahi",
+  "name": "Easir Iqbal Mahi",
+  "shortName": "Easir.",
+  "role": "Full-stack Software Developer & Founder @ Lagbeto",
+  "location": "Dhaka",
+  "quote": "\"I don't work on projects, I work on products.\"",
+  "heroTags": ["TypeScript", "Python", "Go", "Node.js", "Next.js"],
+  "avatarPath": "assets/avatar.jpg",
+  "links": [
+    { "label": "Portfolio", "value": "easirmahi.top", "url": "https://www.easirmahi.top", "logo": "vercel" },
+    { "label": "LinkedIn", "value": "easirmahi", "url": "https://www.linkedin.com/in/easirmahi/", "logo": "linkedin" },
+    { "label": "GitHub", "value": "Sosuke-d-Mahi", "url": "https://github.com/Sosuke-d-Mahi", "logo": "github" },
+    { "label": "Email", "value": "easiriqbalmahi@gmail.com", "url": "mailto:easiriqbalmahi@gmail.com", "logo": "gmail" }
+  ],
+  "building": [
+    {
+      "title": "Lagbeto Platform",
+      "description": "Building full-stack commerce and service discovery.",
+      "tags": ["Next.js", "PostgreSQL"]
+    },
+    {
+      "title": "api-docs",
+      "description": "Interactive API documentation and testing workspace.",
+      "tags": ["TypeScript", "Node.js"]
+    },
+    {
+      "title": "Distributed Systems",
+      "description": "Designing resilient backends and Go microservices.",
+      "tags": ["Go", "Docker"]
+    },
+    {
+      "title": "AI Workflows",
+      "description": "Integrating LLM agents and developer tooling.",
+      "tags": ["Python", "Gemini"]
+    }
+  ],
+  "featuredProjects": [
+    {
+      "repo": "api-docs",
+      "title": "api-docs",
+      "description": "Interactive API documentation and endpoint testing workspace.",
+      "tags": ["TypeScript", "Next.js", "Node.js"],
+      "url": "https://github.com/Sosuke-d-Mahi/api-docs"
+    },
+    {
+      "repo": null,
+      "title": "Lagbeto Platform",
+      "description": "Full-stack commerce and local service discovery platform.",
+      "tags": ["TypeScript", "PostgreSQL", "Docker"],
+      "url": "https://www.easirmahi.top"
+    }
+  ],
+  "techStack": [
+    {
+      "category": "Languages",
+      "items": ["TypeScript", "JavaScript", "Python", "Go", "PHP", "SQL"]
+    },
+    {
+      "category": "Frontend",
+      "items": ["React", "Next.js", "TailwindCSS", "Vue.js", "Astro", "HTML5"]
+    },
+    {
+      "category": "Backend",
+      "items": ["Node.js", "Express", "FastAPI", "Django", "PostgreSQL", "Redis"]
+    },
+    {
+      "category": "Cloud & AI",
+      "items": ["Docker", "Cloudflare", "Vercel", "Google Cloud", "Git", "Gemini"]
+    }
+  ],
+  "theme": {
+    "bg": "#0D0F13",
+    "surface": "#13161C",
+    "surfaceRaised": "#181C24",
+    "border": "#272B36",
+    "textPrimary": "#F3F4F6",
+    "textSecondary": "#9CA3AF",
+    "textMuted": "#6B7280",
+    "accent": "#DC2626",
+    "heatmap": ["#1B1F27", "#5C1418", "#8C181C", "#B91C1C", "#EF4444"]
+  }
+}

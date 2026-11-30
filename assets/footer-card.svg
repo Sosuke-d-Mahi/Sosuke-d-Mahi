@@ -1,25 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Easir Iqbal Mahi — Signature">
-  <defs>
-    <linearGradient id="foot-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#17060A"/>
-      <stop offset="100%" stop-color="#0A0205"/>
-    </linearGradient>
-    <style>
-      .t-bold { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Inter", sans-serif; font-weight: 800; }
-      .t-mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; }
-    </style>
-  </defs>
-
-  <rect x="10" y="10" width="1180" height="220" rx="24" fill="url(#foot-bg)" stroke="#991B1B" stroke-width="2.5"/>
-
-  <g transform="translate(0, 36)" text-anchor="middle">
-    <!-- Signature -->
-    <text class="t-bold" x="600" y="56" font-size="52" fill="#FFFFFF">Easir<tspan fill="#EF4444">.</tspan></text>
-    
-    <!-- Tagline -->
-    <text class="t-mono" x="600" y="96" font-size="15" letter-spacing="2.5" fill="#EF4444">FULL-STACK SOFTWARE DEVELOPER · FOUNDER @ LAGBETO</text>
-
-    <!-- Quote -->
-    <text class="t-bold" x="600" y="142" font-size="17" fill="#FFFFFF">“I don’t seek approval, I seek superiority then I build until reality has no choice but to agree.”</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="96" viewBox="0 0 880 96" fill="none">
+  <style>
+    .h1 { font: 600 32px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; fill: #F3F4F6; letter-spacing: -0.5px; }
+    .h2 { font: 600 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; fill: #F3F4F6; letter-spacing: -0.2px; }
+    .h3 { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; fill: #F3F4F6; }
+    .sub { font: 400 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; fill: #9CA3AF; }
+    .body { font: 400 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; fill: #9CA3AF; }
+    .muted { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; fill: #6B7280; }
+    .mono { font: 500 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #9CA3AF; }
+    .stat { font: 600 24px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; fill: #F3F4F6; }
+  </style>
+  <rect width="880" height="96" rx="12" fill="#13161C"/>
+  <rect x="0.5" y="0.5" width="879" height="95" rx="11.5" stroke="#272B36"/>
+  
+  <text x="440" y="44" text-anchor="middle" class="h2">Easir.</text>
+  <text x="440" y="68" text-anchor="middle" class="sub">Full-stack Software Developer &amp; Founder @ Lagbeto</text>
 </svg>
